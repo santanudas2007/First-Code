@@ -92,7 +92,7 @@ def process_command(command):
         os.startfile("C:\\Users\\SANTANU DAS\\OneDrive\\Desktop")
 
     elif "hello" in command:
-        speak("Hello, I am Sonu, your assistant")
+        speak("Hi! I am Sonu, your assistant")
     
     elif "search" in command:
         query = command.replace("search", "").strip()
